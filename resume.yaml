@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.4/schema.json
 cv:
   name: Grant Montgomery
   location: Richfield MN
@@ -128,6 +129,3 @@ design:
       space_above: 0.25cm
       space_left: 0.4cm
       space_between_items: 0.25cm
-settings:
-  current_date: "today"
-  bold_keywords: []
